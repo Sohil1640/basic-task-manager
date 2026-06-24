@@ -1,0 +1,150 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#111827;
+    color:white;
+    padding:30px;
+}
+
+.container{
+    max-width:700px;
+    margin:auto;
+}
+
+h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#9ca3af;
+    margin-bottom:30px;
+}
+
+#themeBtn{
+    margin-bottom:20px;
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+form{
+    display:flex;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+#taskInput{
+    flex:1;
+    padding:18px;
+    border-radius:12px;
+    border:1px solid #374151;
+    background:#1f2937;
+    color:white;
+}
+
+form button{
+    padding:18px 25px;
+    border:none;
+    border-radius:12px;
+    font-weight:bold;
+}
+
+.stats{
+    display:flex;
+    justify-content:space-between;
+    background:#1f2937;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:25px;
+}
+
+.stats div{
+    text-align:center;
+}
+
+.filters{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.filters button{
+    border:none;
+    border-radius:25px;
+    padding:10px 20px;
+}
+
+#taskList{
+    list-style:none;
+}
+
+.task{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#1f2937;
+    padding:18px;
+    border-radius:12px;
+    margin-bottom:12px;
+}
+
+.task-left{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.task-right{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.task-right button{
+    border:none;
+    padding:8px 14px;
+    border-radius:8px;
+}
+
+.completed{
+    text-decoration:line-through;
+    color:#6b7280;
+}
+
+input[type="checkbox"]{
+    width:20px;
+    height:20px;
+}
+
+.dark{
+    background:#eee9e9;
+    color:black;
+}
+
+.dark .container{
+    color:black;
+}
+
+.dark .task,
+.dark .stats{
+    background:#dddfe2;
+}
+
+.dark #taskInput{
+    background:white;
+    color:black;
+}
+#searchInput{
+    width:100%;
+    padding:12px;
+    margin-bottom:20px;
+    border-radius:10px;
+    border:1px solid #374151;
+}
